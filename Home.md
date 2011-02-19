@@ -13,14 +13,14 @@ To get started with Audiolet, clone the git repository and copy one of the examp
 
 ## User Guide (Coming soon)
 
-Start making noise
-Build your first synth
-Learn about scheduling and patterns
+* Start making noise
+* Build your first synth
+* Learn about scheduling and patterns
 
 ## Developers Guide (Coming soon)
 
-Building audiolet
-Creating AudioletNodes
-Creating Patterns
-About the Scheduler
+* Building audiolet
+* Creating AudioletNodes
+* Creating Patterns
+* About the Scheduler
 
