@@ -7,7 +7,7 @@ Audiolet comes with everything you need to get started, with the exception of a 
 
 To get started with Audiolet, clone the git repository and copy one of the examples to use as a template.  A recently compiled version of Audiolet is kept in the audiolet/ directory.
 
-## User Guide (Coming soon)
+## User Guide
 
 * [[Start|Start Making Noise]] making noise
 * [[Build|Your First Synth]] your first synth
