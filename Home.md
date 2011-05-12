@@ -11,7 +11,7 @@ To get started with Audiolet, clone the git repository and copy one of the examp
 
 * [[Start|Start Making Noise]] making noise
 * [[Build|Your First Synth]] your first synth
-* Learn about scheduling and patterns
+* [[Learn|Playing a Melody]] about scheduling and patterns
 
 ## Developers Guide (Coming soon)
 
