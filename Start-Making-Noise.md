@@ -11,12 +11,12 @@ Now, in your favourite text editor open up *startmakingnoise/js/audiolet_app.js*
 
 ```js
     ...
-    initialize: function() {
+    var AudioletApp = function() {
         this.audiolet = new Audiolet();
         this.sine = new Sine(this.audiolet, 440);
 
         this.sine.connect(this.audiolet.output);
-    }
+    };
     ...
 ```
 

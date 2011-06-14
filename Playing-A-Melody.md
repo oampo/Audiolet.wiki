@@ -9,31 +9,29 @@ In [[part 2|Your First Synth]] we got to the point where we could play single no
 
 ```js
     ...
-    var AudioletApp = new Class({
-        initialize: function() {
-            this.audiolet = new Audiolet();
+    var AudioletApp = function() {
+        this.audiolet = new Audiolet();
 
-            this.audiolet.scheduler.addAbsolute(0, function() {
-                var synth = new Synth(this.audiolet, 262);
-                synth.connect(this.audiolet.output);
-            }.bind(this));
+        this.audiolet.scheduler.addAbsolute(0, function() {
+            var synth = new Synth(this.audiolet, 262);
+            synth.connect(this.audiolet.output);
+        }.bind(this));
 
-            this.audiolet.scheduler.addAbsolute(1, function() {
-                var synth = new Synth(this.audiolet, 262);
-                synth.connect(this.audiolet.output);
-            }.bind(this));
+        this.audiolet.scheduler.addAbsolute(1, function() {
+            var synth = new Synth(this.audiolet, 262);
+            synth.connect(this.audiolet.output);
+        }.bind(this));
 
-            this.audiolet.scheduler.addAbsolute(2, function() {
-                var synth = new Synth(this.audiolet, 392);
-                synth.connect(this.audiolet.output);
-            }.bind(this));
+        this.audiolet.scheduler.addAbsolute(2, function() {
+            var synth = new Synth(this.audiolet, 392);
+            synth.connect(this.audiolet.output);
+        }.bind(this));
 
-            this.audiolet.scheduler.addAbsolute(3, function() {
-                var synth = new Synth(this.audiolet, 392);
-                synth.connect(this.audiolet.output);
-            }.bind(this));
-        }
-    });
+        this.audiolet.scheduler.addAbsolute(3, function() {
+            var synth = new Synth(this.audiolet, 392);
+            synth.connect(this.audiolet.output);
+        }.bind(this));
+    };
     ...
 ```
 
@@ -68,20 +66,18 @@ By using the scheduler's play method, we can automatically grab the next value f
 
 ```js
     ...
-    var AudioletApp = new Class({
-        initialize: function() {
-            this.audiolet = new Audiolet();
+    var AudioletApp = function() {
+        this.audiolet = new Audiolet();
 
-            var frequencyPattern = new PSequence([262, 262, 392, 392], 1);
+        var frequencyPattern = new PSequence([262, 262, 392, 392], 1);
 
-            this.audiolet.scheduler.play([frequencyPattern], 1,
-                function(frequency) {
-                    var synth = new Synth(this.audiolet, frequency);
-                    synth.connect(this.audiolet.output);
-                }.bind(this)
-            );
-        }
-    });
+        this.audiolet.scheduler.play([frequencyPattern], 1,
+            function(frequency) {
+                var synth = new Synth(this.audiolet, frequency);
+                synth.connect(this.audiolet.output);
+            }.bind(this)
+        );
+    };
     ...
 ```
 
@@ -93,27 +89,25 @@ Whilst patterns are often useful for playing through simple lists like we have s
 
 ```js
     ...
-    var AudioletApp = new Class({
-        initialize: function() {
-            this.audiolet = new Audiolet();
+    var AudioletApp = function() {
+        this.audiolet = new Audiolet();
 
-            var melodyA = new PSequence([262, 294, 330, 349]);
-            var melodyB = new PSequence([349, 330, 349, 392]);
-            var melodyC = new PSequence([440, 392, 349, 330]);
-            var frequencyPattern = new PChoose([melodyA, melodyB, melodyC],                                                    Infinity);
+        var melodyA = new PSequence([262, 294, 330, 349]);
+        var melodyB = new PSequence([349, 330, 349, 392]);
+        var melodyC = new PSequence([440, 392, 349, 330]);
+        var frequencyPattern = new PChoose([melodyA, melodyB, melodyC],                                                    Infinity);
 
-            var durationPattern = new PChoose([new PSequence([4, 1, 1, 2]),                                                    new PSequence([2, 2, 1, 3]),
-                                               new PSequence([1, 1, 1, 1])],
-                                              Infinity);
+        var durationPattern = new PChoose([new PSequence([4, 1, 1, 2]),                                                    new PSequence([2, 2, 1, 3]),
+                                           new PSequence([1, 1, 1, 1])],
+                                          Infinity);
 
-            this.audiolet.scheduler.play([frequencyPattern], durationPattern,
-                function(frequency) {
-                    var synth = new Synth(this.audiolet, frequency);
-                    synth.connect(this.audiolet.output);
-                }.bind(this)
-            );
-        }
-    });
+        this.audiolet.scheduler.play([frequencyPattern], durationPattern,
+            function(frequency) {
+                var synth = new Synth(this.audiolet, frequency);
+                synth.connect(this.audiolet.output);
+            }.bind(this)
+        );
+    };
     ...
 ```
 
