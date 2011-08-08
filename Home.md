@@ -19,4 +19,5 @@ To get started with Audiolet, clone the git repository and create a copy of the 
 * Creating AudioletNodes
 * Creating Patterns
 * About the Scheduler
+* [[Style Guide]]
 
