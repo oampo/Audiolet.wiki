@@ -5,9 +5,9 @@ Audiolet is a JavaScript library for real-time audio synthesis and composition f
 ## Installation
 Audiolet comes with everything you need to get started, with the exception of a browser.  Currently it supports Firefox 4 and versions of Chrome with the Web Audio API enabled.
 
-To get started with Audiolet, clone the git repository and copy one of the examples to use as a template.  A recently compiled version of Audiolet is kept in the audiolet/ directory.
+To get started with Audiolet, clone the git repository and create a copy of the template in the examples folder.  A recently compiled version of Audiolet is kept in the audiolet/ directory.
 
-## User Guide
+## Getting Started
 
 * [[Start|Start Making Noise]] making noise
 * [[Build|Your First Synth]] your first synth
@@ -15,7 +15,7 @@ To get started with Audiolet, clone the git repository and copy one of the examp
 
 ## Developers Guide (Coming soon)
 
-* Building Audiolet
+* [[Building Audiolet]]
 * Creating AudioletNodes
 * Creating Patterns
 * About the Scheduler
