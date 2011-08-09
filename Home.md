@@ -23,7 +23,7 @@ To get started with Audiolet, clone the git repository and create a copy of the 
 ## Developer Documentation
 
 * [[Building Audiolet]]
-* Creating AudioletNodes
+* [[Creating Custom Nodes]]
 * Creating Patterns
 * About the Scheduler
 * [[Style Guide]]
