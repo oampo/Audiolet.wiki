@@ -18,6 +18,7 @@ To get started with Audiolet, clone the git repository and create a copy of the 
 ### How Stuff Works
 
 * [[Building Blocks]] of Audiolet
+* [[Using Tunings and Scales]]
 * [API Documentation](http://oampo.github.com/Audiolet/api.html)
 
 ## Developer Documentation
