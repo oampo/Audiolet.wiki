@@ -7,13 +7,20 @@ Audiolet comes with everything you need to get started, with the exception of a 
 
 To get started with Audiolet, clone the git repository and create a copy of the template in the examples folder.  A recently compiled version of Audiolet is kept in the audiolet/ directory.
 
-## Getting Started
+## User Documentation
+
+### Getting Started
 
 * [[Start|Start Making Noise]] making noise
 * [[Build|Your First Synth]] your first synth
 * [[Learn|Playing a Melody]] about scheduling and patterns
 
-## Developers Guide (Coming soon)
+### How Stuff Works
+
+* [[Building Blocks]] of Audiolet
+* [API Documentation](http://oampo.github.com/Audiolet/api.html)
+
+## Developer Documentation
 
 * [[Building Audiolet]]
 * Creating AudioletNodes
