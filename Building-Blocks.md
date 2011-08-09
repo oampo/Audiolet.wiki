@@ -45,6 +45,7 @@ var mulAdd = new MulAdd(audiolet, 50, 150); // Scale -1 to 1 -> 100 to 200
 sine.connect(mulAdd);
 // Connect to filter input 1 (linked to the frequency parameter)
 mulAdd.connect(filter, 0, 1);
+```
 
 ## Groups
 
