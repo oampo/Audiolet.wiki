@@ -95,9 +95,11 @@ Whilst patterns are often useful for playing through simple lists like we have s
         var melodyA = new PSequence([262, 294, 330, 349]);
         var melodyB = new PSequence([349, 330, 349, 392]);
         var melodyC = new PSequence([440, 392, 349, 330]);
-        var frequencyPattern = new PChoose([melodyA, melodyB, melodyC],                                                    Infinity);
+        var frequencyPattern = new PChoose([melodyA, melodyB, melodyC],
+                                           Infinity);
 
-        var durationPattern = new PChoose([new PSequence([4, 1, 1, 2]),                                                    new PSequence([2, 2, 1, 3]),
+        var durationPattern = new PChoose([new PSequence([4, 1, 1, 2]),
+                                           new PSequence([2, 2, 1, 3]),
                                            new PSequence([1, 1, 1, 1])],
                                           Infinity);
 
