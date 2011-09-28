@@ -21,10 +21,10 @@ Here you can see that tunings are defined by a series of semitone values.  For t
 
 ## Creating a Scale
 
-Creating a new scale is almost identical to creating a Tuning, but instead of passing semitone values we instead pass the degrees to use.  For example to create the Phyrgian scale:
+Creating a new scale is almost identical to creating a Tuning, but instead of passing semitone values we instead pass the degrees to use.  For example to create the Phrygian scale:
 
 ```js
-var PhryianScale = function(tuning) {
+var PhrygianScale = function(tuning) {
     var degrees = [0, 1, 3, 5, 7, 8, 10];
     Scale.call(this, degrees, tuning);
 };
