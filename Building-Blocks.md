@@ -19,9 +19,9 @@ saw.connect(filter); // Connect input 0 of the saw wave to input 0 of the filter
 
 ## Inputs and Outputs
 
-AudioletInputs and AudioletOutputs are how nodes connect with the outside world.  Buffers of audio data are received from any nodes connected to each input, processed, and the results are written to buffers at the outputs.  The inputs and outputs themselves are contained within two arrays (unsurprisingly called this.inputs and this.outputs) within the node.  Generally you will never interact directly with an input or an output, instead using the methods contained within the node for connection, disconnection, and access to the buffers.
+AudioletInputs and AudioletOutputs are how nodes connect with the outside world.  Audio samples are received from any nodes connected to each input, processed, and the results are written to the outputs.  The inputs and outputs themselves are contained within two arrays (unsurprisingly called this.inputs and this.outputs) within the node.  Generally you will never interact directly with an input or an output, instead using the methods contained within the node for connection and disconnection.
 
-If more than one node is connected to an input, then the buffers taken from their outputs are summed before being processed by the node.  If an output is connected to more than one input then the values in it's buffers will be the same at each input, and will not be split in any way between the inputs.
+If more than one node is connected to an input, then the samples taken from their outputs are summed before being processed by the node.  If an output is connected to more than one input then the values in it's samples will be the same at each input, and will not be split in any way between the inputs.
 
 ## Parameters
 
