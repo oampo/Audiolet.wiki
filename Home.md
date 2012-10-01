@@ -29,3 +29,6 @@ To get started with Audiolet, clone the git repository and create a copy of the 
 * About the Scheduler
 * [[Style Guide]]
 
+## Other
+* [[Plans|Audiolet 2]] for Audiolet 2
+
