@@ -6,7 +6,7 @@ The Web Audio API is gaining traction and is steadily being adopted in more plac
 
 ## Possible Features
 
-**TODO**: Add/link to bugs for all of these
+**TODO**: Add/link to issues for all of these
 
 * Tight integration with the Web Audio API
 * Messaging support (see [#40](https://github.com/oampo/Audiolet/pull/40))
